@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Project state (index snapshot — too large and machine-specific)
+bsky_index_state.pkl
+
+# Sentence transformers cache
+.cache/
+~/cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
